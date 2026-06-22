@@ -1,0 +1,122 @@
+[
+  {
+    "instrumentUsed": "MICRO-OHMMETER",
+    "makeBrand": "AEMC",
+    "calibrationDate": "2027-04-13",
+    "instrumentSerialNo": "138585UADV"
+  },
+  {
+    "instrumentUsed": "MULTIFUNCTION TESTER",
+    "makeBrand": "FLUKE",
+    "calibrationDate": "2026-05-20",
+    "instrumentSerialNo": "3718082"
+  },
+  {
+    "instrumentUsed": "RCCB DIGITAL TESTER",
+    "makeBrand": "CLIPSAL",
+    "calibrationDate": "2026-10-03",
+    "instrumentSerialNo": "136344"
+  },
+  {
+    "instrumentUsed": "CABLE ANALYSER",
+    "makeBrand": "FLUKE",
+    "calibrationDate": "2026-08-15",
+    "instrumentSerialNo": "21370317-330"
+  },
+  {
+    "instrumentUsed": "AERIAL LIFT TEST SET (AC HIPOT)",
+    "makeBrand": "HIGH VOLTAGE INC",
+    "calibrationDate": "2027-01-29",
+    "instrumentSerialNo": "504"
+  },
+  {
+    "instrumentUsed": "BATTERY HITESTER",
+    "makeBrand": "HIOKI",
+    "calibrationDate": "2026-08-12",
+    "instrumentSerialNo": "200444244"
+  },
+  {
+    "instrumentUsed": "2000A CURRENT CLAMP",
+    "makeBrand": "KYORITSU",
+    "calibrationDate": "2026-10-02",
+    "instrumentSerialNo": "0353472"
+  },
+  {
+    "instrumentUsed": "DIGITAL RCD TESTER",
+    "makeBrand": "KYORITSU",
+    "calibrationDate": "2026-08-08",
+    "instrumentSerialNo": "E0052541"
+  },
+  {
+    "instrumentUsed": "DIGITAL LOW RESISTANCE OHMMETER",
+    "makeBrand": "MEGGER",
+    "calibrationDate": "2027-01-29",
+    "instrumentSerialNo": "101102171"
+  },
+  {
+    "instrumentUsed": "INSULATION TESTER 5KV",
+    "makeBrand": "MEGGER",
+    "calibrationDate": "2027-01-29",
+    "instrumentSerialNo": "111011/1198"
+  },
+  {
+    "instrumentUsed": "CPC 100",
+    "makeBrand": "OMICRON",
+    "calibrationDate": "2027-01-29",
+    "instrumentSerialNo": "NL849X"
+  },
+  {
+    "instrumentUsed": "CMC 356",
+    "makeBrand": "OMICRON",
+    "calibrationDate": "2027-01-28",
+    "instrumentSerialNo": "VK245E"
+  },
+  {
+    "instrumentUsed": "AC/DC CLAMP METER",
+    "makeBrand": "WEIDMULLER",
+    "calibrationDate": "2026-05-20",
+    "instrumentSerialNo": "1401102"
+  },
+  {
+    "instrumentUsed": "INSULATION CONTINUITY TESTER 1KV",
+    "makeBrand": "KYORITSU",
+    "calibrationDate": "2026-05-20",
+    "instrumentSerialNo": "5183266"
+  },
+  {
+    "instrumentUsed": "INSULATION CONTINUITY TESTER 1KV",
+    "makeBrand": "KYORITSU",
+    "calibrationDate": "2026-05-20",
+    "instrumentSerialNo": "W8270830"
+  },
+  {
+    "instrumentUsed": "INSULATION CONTINUITY TESTER 1kV",
+    "makeBrand": "KYORITSU",
+    "calibrationDate": "2026-11-06",
+    "instrumentSerialNo": "W8493308"
+  },
+  {
+    "instrumentUsed": "INSULATION TESTER 5KV",
+    "makeBrand": "MEGGER",
+    "calibrationDate": "2026-07-29",
+    "instrumentSerialNo": "102354543"
+  },
+  {
+    "instrumentUsed": "INSULATION CONTINUITY TESTER 1kV",
+    "makeBrand": "KYORITSU",
+    "calibrationDate": "2026-08-08",
+    "instrumentSerialNo": "5240842"
+  },
+  {
+    "instrumentUsed": "INSULATION CONTINUITY TESTER 1kV",
+    "makeBrand": "KYORITSU",
+    "calibrationDate": "2026-11-06",
+    "instrumentSerialNo": "W8508315"
+  },
+  {
+    "instrumentUsed": "AC/DC CLAMP METER",
+    "makeBrand": "WEIDMULLER",
+    "calibrationDate": "2026-11-28",
+    "instrumentSerialNo": "1401104"
+  }
+]
